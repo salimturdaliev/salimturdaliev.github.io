@@ -3,11 +3,106 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Salim Turdaliev, PhD. Energy economics, behavioral interventions, household welfare, and applied policy evaluation.">
-    <title>Salim Turdaliev | Energy Economist</title>
+    <meta name="description" content="Salim Turdaliev, Assistant Professor of Economics. Research on energy policy and household welfare, with applied work in policy evaluation and data science.">
+    <title>Salim Turdaliev | Assistant Professor of Economics</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="preload" href="assets/profile.jpg?v=full-20260711" as="image">
     <link rel="stylesheet" href="styles.css?v=multipage-20260711">
+    <style>
+      .academic-home { line-height: 1.55; }
+      .academic-home .section { padding-block: 34px; }
+      .academic-home h2 { font-size: 1.45rem; margin-bottom: 15px; }
+      .academic-home .profile {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 150px;
+        column-gap: 48px;
+        align-items: start;
+      }
+      .academic-home .profile h1 {
+        font-size: 2.45rem;
+        margin-bottom: 9px;
+        line-height: 1.12;
+        overflow-wrap: anywhere;
+      }
+      .appointment { margin-bottom: 2px; color: var(--forest-dark); font-weight: 720; }
+      .affiliation { margin-bottom: 12px; color: var(--muted); }
+      .profile-copy { max-width: 68ch; margin-bottom: 0; }
+      .profile-photo {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+      }
+      .profile-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px 18px;
+        margin-top: 15px;
+        font-size: 0.94rem;
+        font-weight: 680;
+      }
+      .home-work {
+        display: grid;
+        grid-template-columns: minmax(0, 1.9fr) minmax(220px, 1fr);
+        gap: 42px;
+        border-top: 1px solid var(--line);
+      }
+      .home-work > *, .brief-index > * { min-width: 0; }
+      .academic-home .section-link { margin-top: 12px; font-size: 0.93rem; }
+      .home-paper-list, .brief-index {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        border-top: 1px solid var(--line);
+      }
+      .home-paper-list li {
+        display: grid;
+        grid-template-columns: 3.2em minmax(0, 1fr);
+        gap: 10px;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .home-paper-list time {
+        color: var(--rust);
+        font-size: 0.88rem;
+        font-weight: 710;
+      }
+      .home-paper-list a, .brief-index a { font-weight: 680; }
+      .home-paper-list p, .brief-index p {
+        margin: 2px 0 0;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+      .applied-work {
+        border-left: 1px solid var(--line);
+        padding-left: 26px;
+      }
+      .applied-work p { margin-bottom: 10px; font-size: 0.94rem; }
+      .applied-work .section-link { margin-top: 2px; }
+      .academic-home .home-briefs, .academic-home #about { border-top: 1px solid var(--line); }
+      .brief-index {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 26px;
+      }
+      .brief-index li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+      .academic-home #about .prose { max-width: 76ch; }
+      .academic-home .contact-inner { padding-block: 32px; }
+
+      @media (max-width: 720px) {
+        .academic-home .section { padding-block: 23px; }
+        .academic-home .profile { grid-template-columns: minmax(0, 1fr) 86px; gap: 10px 16px; }
+        .academic-home .profile h1 { font-size: 1.75rem; }
+        .affiliation { font-size: 0.87rem; margin-bottom: 0; }
+        .profile-photo { grid-row: 1; }
+        .profile-summary { grid-column: 1 / -1; }
+        .profile-links { margin-top: 10px; }
+        .home-work, .brief-index { grid-template-columns: 1fr; }
+        .home-work { gap: 22px; }
+        .applied-work { padding: 18px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+      }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -26,35 +121,56 @@
       </nav>
     </header>
 
-    <main id="main">
-      <section class="hero section home-hero" id="top">
-        <div class="hero-content">
-          <p class="eyebrow">Energy and environmental economics</p>
+    <main id="main" class="academic-home">
+      <section class="section profile" id="top" aria-label="Academic profile">
+        <div class="profile-identity">
           <h1>Salim Turdaliev</h1>
-          <p class="degree">PhD in Economics</p>
-          <p class="hero-copy">I study how energy reforms, price incentives, and behavioral interventions shape household decisions, welfare, and environmental outcomes.</p>
-          <div class="hero-actions" aria-label="Primary links">
-            <a class="button primary" href="research.html">Explore research</a>
-            <a class="button secondary" href="cv.html">View CVs</a>
-          </div>
+          <p class="appointment">Assistant Professor, Faculty of Economics</p>
+          <p class="affiliation">Prague University of Economics and Business &middot; Prague, Czech Republic</p>
         </div>
-        <figure class="portrait-panel">
-          <img src="assets/profile.jpg?v=full-20260711" alt="Portrait of Salim Turdaliev" width="1109" height="1522">
-          <figcaption>Prague University of Economics and Business</figcaption>
-        </figure>
+        <img class="profile-photo" src="assets/profile.jpg?v=full-20260711" alt="Portrait of Salim Turdaliev" width="1109" height="1522">
+        <div class="profile-summary">
+          <p class="profile-copy">I study how electricity pricing, behavioral interventions, and energy insecurity affect household decisions and welfare. I use field experiments and applied econometrics in my research and policy evaluation work.</p>
+          <nav class="profile-links" aria-label="Profile links">
+            <a href="assets/salim-turdaliev-academic-cv.pdf?v=20261205">Academic CV (PDF)</a>
+            <a href="assets/salim-turdaliev-industry-cv.pdf?v=20261205">Industry CV (PDF)</a>
+            <a href="publications.html">Publications</a>
+            <a href="mailto:salimturdaliev@gmail.com">Email</a>
+          </nav>
+        </div>
       </section>
 
-      <section class="signal-bar" aria-label="Research profile highlights">
-        <div><strong>Energy policy</strong><span>Pricing, subsidies, and household welfare</span></div>
-        <div><strong>Causal inference</strong><span>RCTs, natural experiments, and policy evaluation</span></div>
-        <div><strong>Applied policy</strong><span>European institutions and international organizations</span></div>
+      <div class="section home-work">
+        <section aria-labelledby="selected-papers">
+          <h2 id="selected-papers">Selected publications</h2>
+          <ul class="home-paper-list">
+            <li><time datetime="2026">2026</time><div><a href="https://doi.org/10.1007/s10640-025-01064-z">How effective are intermittent energy reports?</a><p><em>Environmental and Resource Economics</em> &middot; with Y. Sargsyan and S. van Koten</p></div></li>
+            <li><time datetime="2025">2025</time><div><a href="https://doi.org/10.1007/s10668-025-05973-3">Exploring the dirty side: increasing block pricing and dirty fuel purchases</a><p><em>Environment, Development and Sustainability</em></p></div></li>
+            <li><time datetime="2023">2023</time><div><a href="https://doi.org/10.1142/S2010007823500173">Household-specific social norms, electricity demand, and carbon emissions</a><p><em>Climate Change Economics</em></p></div></li>
+          </ul>
+          <a class="section-link" href="publications.html">All publications</a>
+        </section>
+        <section class="applied-work" aria-labelledby="applied-heading">
+          <h2 id="applied-heading">Policy &amp; consulting</h2>
+          <p>I have worked on evaluations for the European Commission and Eurofound, combining causal analysis with data validation and reporting for policy decisions.</p>
+          <p>Selected report: <a href="https://data.europa.eu/doi/10.2873/0431952">Prospective study on the future of the postal sector</a> (European Commission, 2024).</p>
+          <a class="section-link" href="teaching.html#professional">Applied experience</a>
+        </section>
+      </div>
+
+      <section class="section home-briefs" aria-labelledby="briefs-heading">
+        <h2 id="briefs-heading">Research briefs</h2>
+        <ul class="brief-index">
+          <li><a href="research-nudging-armenia.html">Nudging energy conservation in Armenia</a><p>How intermittent social-comparison reports preserved electricity savings.</p></li>
+          <li><a href="research-russia-block-tariff.html">Russia's block tariff experiment</a><p>Energy savings, dirty fuels, and unintended distributional consequences.</p></li>
+          <li><a href="research-electricity-outages-kyrgyzstan.html">Electricity outages and child growth</a><p>Why reliable electricity matters for health and long-term development.</p></li>
+          <li><a href="research-student-success.html">What drives student success?</a><p>Engagement, preparation, and constraints facing students.</p></li>
+        </ul>
+        <a class="section-link" href="research.html">Research overview</a>
       </section>
 
-      <section class="section two-column" id="about">
-        <div class="section-heading">
-          <p class="eyebrow">About</p>
-          <h2>Evidence for better energy and social policy.</h2>
-        </div>
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
         <div class="prose">
           <p>Using experimental, quasi-experimental, and other econometric methods, my research explores how energy reforms and policies shape household behavior, welfare, and environmental outcomes. I employ a wide range of approaches including randomized controlled trials (RCTs), natural experiments, policy evaluation techniques (DiD, matching, causal inference, Markov modeling), as well as cost-effectiveness and welfare analysis.</p>
           <p>My research particularly emphasizes the intersection of energy and climate policy with household welfare. I study electricity pricing reforms such as increasing block tariffs and subsidies, behavioral interventions like nudges and peer comparison reports, and cross-sectoral spillovers across electricity and gas. I also examine issues of energy insecurity, including how outages affect children's health and how pricing reforms can unintentionally push households toward dirtier fuels.</p>
@@ -62,34 +178,6 @@
           <p>In addition to research, I have extensive teaching and mentoring experience. I have lectured at Westminster International University in Tashkent, the Management Development Institute of Singapore in Tashkent, and Charles University in Prague. My courses cover econometrics, statistics, policy evaluation, and energy and environmental economics, where I also mentor students in applying empirical methods to real-world policy challenges.</p>
           <p>I have published as both a first and last author in respected journals, including <em>Environmental &amp; Resource Economics</em> (first author), <em>Climate Change Economics</em> (sole author), <em>Environment, Development and Sustainability</em> (sole author), <em>Eastern European Economics</em> (2, first author), and the <em>Journal of Statistics and Data Science Education</em> (last author), among others.</p>
         </div>
-      </section>
-
-      <section class="section section-band home-section">
-        <div class="section-heading wide">
-          <p class="eyebrow">Featured research</p>
-          <h2>Research with practical policy implications</h2>
-          <p class="section-intro">Four accessible briefs explain the evidence, findings, and policy lessons behind selected studies.</p>
-        </div>
-        <div class="overview-grid">
-          <a class="overview-card" href="research-nudging-armenia.html"><span class="tag">Behavioral intervention</span><h3>Nudging energy conservation in Armenia</h3><p>How intermittent social-comparison reports preserved electricity savings.</p><span class="text-link">Read brief</span></a>
-          <a class="overview-card" href="research-russia-block-tariff.html"><span class="tag">Energy pricing</span><h3>Russia's block tariff experiment</h3><p>Energy savings, dirty fuels, and unintended distributional consequences.</p><span class="text-link">Read brief</span></a>
-          <a class="overview-card" href="research-electricity-outages-kyrgyzstan.html"><span class="tag">Energy insecurity</span><h3>Electricity outages and child growth</h3><p>Why reliable electricity is important for health and long-term development.</p><span class="text-link">Read brief</span></a>
-          <a class="overview-card" href="research-student-success.html"><span class="tag">Economics of education</span><h3>What drives student success?</h3><p>Evidence on engagement, preparation, and constraints facing students.</p><span class="text-link">Read brief</span></a>
-        </div>
-        <a class="section-link" href="research.html">View all research</a>
-      </section>
-
-      <section class="section home-section">
-        <div class="section-heading wide">
-          <p class="eyebrow">Selected publications</p>
-          <h2>Recent academic work</h2>
-        </div>
-        <div class="publication-list compact-publications">
-          <article class="publication featured"><time>2026</time><div><h4>How effective are intermittent energy reports? Evidence from a long-term behavioral intervention in energy conservation</h4><p>Turdaliev, S., Sargsyan, Y., &amp; van Koten, S. <em>Environmental and Resource Economics</em>, 89(1).</p><a href="https://doi.org/10.1007/s10640-025-01064-z" target="_blank" rel="noreferrer">Article</a></div></article>
-          <article class="publication"><time>2025</time><div><h4>Exploring the dirty side: The heterogeneous impact of increasing block pricing on the propensity to purchase dirty fuels</h4><p>Turdaliev, S. <em>Environment, Development and Sustainability</em>.</p><a href="https://doi.org/10.1007/s10668-025-05973-3" target="_blank" rel="noreferrer">Article</a></div></article>
-          <article class="publication"><time>2023</time><div><h4>Household-specific social norms, the elasticity of electricity demand, and carbon emissions reductions in the residential sector</h4><p>Turdaliev, S. <em>Climate Change Economics</em>, 14(3).</p><a href="https://doi.org/10.1142/S2010007823500173" target="_blank" rel="noreferrer">Article</a></div></article>
-        </div>
-        <a class="section-link" href="publications.html">View complete publication record</a>
       </section>
 
       <section class="contact-section">
